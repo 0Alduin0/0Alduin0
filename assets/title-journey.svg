@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="70" viewBox="0 0 760 70">
+  <defs><linearGradient id="u" x2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs>
+  <rect width="760" height="70" rx="12" fill="#0d1117"/>
+  <text x="380" y="45" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',monospace" font-size="26" font-weight="700" xml:space="preserve"><tspan fill="#a78bfa">{<animate attributeName="fill" values="#a78bfa;#2dd4bf;#a78bfa" dur="3s" repeatCount="indefinite"/></tspan><tspan fill="#2dd4bf">  EĞİTİM &amp; SERTİFİKALAR  </tspan><tspan fill="#a78bfa">}<animate attributeName="fill" values="#a78bfa;#2dd4bf;#a78bfa" dur="3s" repeatCount="indefinite"/></tspan></text>
+  <rect x="150" y="57" width="461" height="3" fill="url(#u)"><animate attributeName="width" values="0;461;461;0" dur="4s" repeatCount="indefinite"/></rect>
+</svg>

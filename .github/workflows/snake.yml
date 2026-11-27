@@ -1,0 +1,38 @@
+name: Katkı yılanını oluştur
+
+on:
+  schedule:
+    - cron: "0 21 * * *" # her gün 00:00 (Europe/Istanbul)
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Turkuaz yılan animasyonlarını üret
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=%232dd4bf&color_dots=%23161b22,%230e4f4a,%23127a70,%231fb5a3,%235eead4
+            dist/github-snake.svg?palette=github-light&color_snake=%230d9488&color_dots=%23ebedf0,%2399f6e4,%235eead4,%2314b8a6,%230f766e
+
+      - name: gh-pages dalına yayınla
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
+        with:
+          build_dir: dist
+          target_branch: gh-pages
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

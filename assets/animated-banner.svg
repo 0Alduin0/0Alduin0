@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#060a12"/><stop offset="1" stop-color="#0a1c24"/></linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="seg" x="131" y="264" width="13" height="8" patternUnits="userSpaceOnUse"><rect x="11" width="2" height="8" fill="#0d1f26"/></pattern>
+  </defs>
+
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+
+  <!-- arka plan pikselleri -->
+  <g fill="#2dd4bf">
+    <rect x="40" y="42" width="4" height="4" opacity=".35"/>
+    <rect x="560" y="40" width="3" height="3" opacity=".3"><animate attributeName="opacity" values=".1;.6;.1" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="1150" y="250" width="3" height="3" opacity=".35"/>
+    <rect x="980" y="30" width="4" height="4" opacity=".3"><animate attributeName="opacity" values=".6;.1;.6" dur="3.2s" repeatCount="indefinite"/></rect>
+    <rect x="470" y="310" width="4" height="4" opacity=".25"/>
+  </g>
+
+  <!-- yükselen bitler -->
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',monospace" font-size="13" fill="#2dd4bf">
+    <text x="610" y="320" opacity="0">1<animate attributeName="y" values="320;80" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="6s" repeatCount="indefinite"/></text>
+    <text x="655" y="320" opacity="0" fill="#a78bfa">0<animate attributeName="y" values="320;60" dur="7s" begin="-2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="7s" begin="-2.5s" repeatCount="indefinite"/></text>
+    <text x="690" y="320" opacity="0">1<animate attributeName="y" values="320;100" dur="5.5s" begin="-4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.6;0" dur="5.5s" begin="-4s" repeatCount="indefinite"/></text>
+    <text x="1175" y="320" opacity="0" fill="#a78bfa">0<animate attributeName="y" values="320;40" dur="8s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.5;0" dur="8s" begin="-1s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- süzülen semboller -->
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',monospace" font-weight="700">
+    <text x="600" y="110" fill="#a78bfa" font-size="24" opacity=".8">{ }<animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/></text>
+    <text x="560" y="250" fill="#2dd4bf" font-size="18" opacity=".6">&lt;/&gt;<animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></text>
+  </g>
+
+  <!-- sol metin -->
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,'Cascadia Mono','DejaVu Sans Mono',monospace">
+    <text x="65" y="135" fill="#e6edf3" font-size="54" font-weight="700">ENES YÜREKLİ</text>
+    <text x="67" y="185" fill="#2dd4bf" font-size="22">&gt; computer_engineer.exe <tspan>█<animate attributeName="fill-opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+    <text x="67" y="228" fill="#7d8f9c" font-size="17">backend • games • automation • ai</text>
+    <text x="67" y="273" fill="#a78bfa" font-size="13" font-weight="700">LVL 04</text>
+    <rect x="128" y="261" width="240" height="14" fill="#0d1f26" stroke="#1f4b52" stroke-width="2"/>
+    <rect x="131" y="264" width="0" height="8" fill="#2dd4bf"><animate attributeName="width" values="0;234;234;0" keyTimes="0;.8;.95;1" dur="6s" repeatCount="indefinite"/></rect>
+    <rect x="131" y="264" width="234" height="8" fill="url(#seg)"/>
+    <text x="380" y="273" fill="#7d8f9c" font-size="13">XP</text>
+  </g>
+
+  <!-- piksel sahne -->
+  <g transform="translate(720 52)">
+    <!-- karakter -->
+    <g>
+      <rect x="52" y="36" width="88" height="6" fill="#1e293b"/>
+      <rect x="48" y="40" width="8" height="36" fill="#1e293b"/>
+      <rect x="136" y="40" width="8" height="36" fill="#1e293b"/>
+      <rect x="60" y="50" width="72" height="70" fill="#e8b896"/>
+      <rect x="58" y="42" width="76" height="16" fill="#2a1c14"/>
+      <rect x="58" y="58" width="10" height="14" fill="#2a1c14"/>
+      <rect x="124" y="58" width="10" height="14" fill="#2a1c14"/>
+      <rect x="68" y="58" width="28" height="6" fill="#2a1c14"/>
+      <rect x="96" y="58" width="12" height="4" fill="#2a1c14"/>
+      <rect x="44" y="70" width="16" height="26" fill="#2dd4bf"/>
+      <rect x="48" y="74" width="8" height="18" fill="#0f766e"/>
+      <rect x="132" y="70" width="16" height="26" fill="#2dd4bf"/>
+      <rect x="136" y="74" width="8" height="18" fill="#0f766e"/>
+      <rect x="74" y="73" width="12" height="3" fill="#2a1c14"/>
+      <rect x="106" y="73" width="12" height="3" fill="#2a1c14"/>
+      <g fill="#0b0f14">
+        <rect x="76" y="80" width="8" height="10"><animate attributeName="height" values="10;10;2;10" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="80;80;84;80" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></rect>
+        <rect x="108" y="80" width="8" height="10"><animate attributeName="height" values="10;10;2;10" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/><animate attributeName="y" values="80;80;84;80" keyTimes="0;.9;.95;1" dur="4s" repeatCount="indefinite"/></rect>
+      </g>
+      <rect x="86" y="101" width="4" height="3" fill="#9a4a3c"/>
+      <rect x="102" y="101" width="4" height="3" fill="#9a4a3c"/>
+      <rect x="89" y="104" width="14" height="3" fill="#9a4a3c"/>
+      <rect x="86" y="120" width="20" height="8" fill="#d9a27f"/>
+      <rect x="60" y="128" width="72" height="90" fill="#0f766e"/>
+      <rect x="66" y="122" width="60" height="10" fill="#115e59"/>
+      <rect x="84" y="130" width="3" height="20" fill="#ccfbf1"/>
+      <rect x="105" y="130" width="3" height="20" fill="#ccfbf1"/>
+      <text x="96" y="178" text-anchor="middle" fill="#99f6e4" font-family="ui-monospace,Consolas,'DejaVu Sans Mono',monospace" font-size="14" font-weight="700">&lt;/&gt;</text>
+      <rect x="44" y="134" width="18" height="70" fill="#0f766e"/>
+      <rect x="44" y="134" width="4" height="70" fill="#115e59"/>
+      <rect x="44" y="203" width="18" height="12" fill="#e8b896"/>
+      <rect x="130" y="134" width="18" height="56" fill="#0f766e"/>
+      <rect x="130" y="180" width="36" height="16" fill="#0f766e"/>
+    </g>
+
+    <!-- kupa -->
+    <g>
+      <rect x="4" y="195" width="18" height="20" fill="#a78bfa"/>
+      <rect x="4" y="195" width="18" height="4" fill="#c4b5fd"/>
+      <rect x="22" y="199" width="6" height="3" fill="#a78bfa"/>
+      <rect x="25" y="199" width="3" height="11" fill="#a78bfa"/>
+      <rect x="22" y="207" width="6" height="3" fill="#a78bfa"/>
+      <g fill="#94a3b8">
+        <rect x="8" y="186" width="3" height="5" opacity="0"><animate attributeName="y" values="188;172" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="2s" repeatCount="indefinite"/></rect>
+        <rect x="15" y="186" width="3" height="5" opacity="0"><animate attributeName="y" values="188;170" dur="2s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.7;0" dur="2s" begin="-1s" repeatCount="indefinite"/></rect>
+      </g>
+    </g>
+
+    <!-- masa -->
+    <rect y="215" width="450" height="12" fill="#16323a"/>
+    <rect y="215" width="450" height="3" fill="#1f4b52"/>
+    <rect x="24" y="227" width="14" height="70" fill="#0d1f26"/>
+    <rect x="412" y="227" width="14" height="70" fill="#0d1f26"/>
+
+    <!-- klavye ve eller -->
+    <rect x="156" y="207" width="52" height="8" fill="#1e293b"/>
+    <g fill="#64748b"><rect x="160" y="209" width="4" height="2"/><rect x="166" y="209" width="4" height="2"/><rect x="172" y="209" width="4" height="2"/><rect x="178" y="209" width="4" height="2"/><rect x="184" y="209" width="4" height="2"/><rect x="190" y="209" width="4" height="2"/><rect x="196" y="209" width="8" height="2"/></g>
+    <g fill="#e8b896">
+      <rect x="164" y="194" width="14" height="10"><animate attributeName="y" values="194;190;194" dur=".35s" repeatCount="indefinite"/></rect>
+      <rect x="182" y="194" width="14" height="10"><animate attributeName="y" values="190;194;190" dur=".35s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- monitör -->
+    <rect x="310" y="200" width="20" height="8" fill="#1f4b52"/>
+    <rect x="290" y="207" width="60" height="8" fill="#1f4b52"/>
+    <rect x="290" y="207" width="60" height="2" fill="#2dd4bf"/>
+    <rect x="222" y="78" width="196" height="122" rx="5" fill="#0b1118" stroke="#2dd4bf" stroke-width="5" filter="url(#glow)"/>
+    <rect x="233" y="89" width="174" height="100" fill="#05080d"/>
+    <rect x="233" y="89" width="174" height="11" fill="#0f1720"/>
+    <g font-family="ui-monospace,SFMono-Regular,Consolas,'DejaVu Sans Mono',monospace">
+      <text x="240" y="97" fill="#7d8f9c" font-size="8">main.py</text>
+      <g font-size="11">
+        <text x="244" y="118"><tspan fill="#c084fc">def</tspan><tspan fill="#e6edf3"> solve(problem):</tspan></text>
+        <text x="257" y="136"><tspan fill="#2dd4bf">while</tspan><tspan fill="#e6edf3"> not done:</tspan></text>
+        <text x="270" y="154"><tspan fill="#fbbf24">build</tspan><tspan fill="#e6edf3">() </tspan><tspan fill="#2dd4bf">▌<animate attributeName="fill-opacity" values="1;0" dur="1s" calcMode="discrete" repeatCount="indefinite"/></tspan></text>
+        <text x="257" y="172"><tspan fill="#c084fc">return</tspan><tspan fill="#e6edf3"> impact</tspan></text>
+      </g>
+    </g>
+
+    <!-- monitör üstündeki kedi -->
+    <g>
+      <g fill="#f59e0b">
+        <rect x="356" y="44" width="4" height="4"/>
+        <rect x="368" y="44" width="4" height="4"/>
+        <rect x="356" y="48" width="16" height="4"/>
+        <rect x="352" y="52" width="24" height="8"/>
+        <rect x="356" y="60" width="36" height="16"/>
+      </g>
+      <g fill="#b45309"><rect x="372" y="60" width="4" height="8"/><rect x="380" y="60" width="4" height="8"/><rect x="360" y="48" width="8" height="2"/></g>
+      <rect x="356" y="68" width="8" height="4" fill="#fde68a"/>
+      <rect x="362" y="57" width="4" height="3" fill="#f472b6"/>
+      <g fill="#2dd4bf">
+        <rect x="356" y="52" width="4" height="4"><animate attributeName="height" values="4;4;1;4" keyTimes="0;.88;.93;1" dur="5s" repeatCount="indefinite"/></rect>
+        <rect x="368" y="52" width="4" height="4"><animate attributeName="height" values="4;4;1;4" keyTimes="0;.88;.93;1" dur="5s" repeatCount="indefinite"/></rect>
+      </g>
+      <g fill="#f59e0b">
+        <rect x="392" y="68" width="8" height="4"/>
+        <rect x="396" y="56" width="4" height="12"/>
+        <rect x="392" y="52" width="4" height="4" fill="#b45309"/>
+        <animateTransform attributeName="transform" type="rotate" values="0 394 72;14 394 72;0 394 72" dur="1.8s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- parıltılar -->
+    <g fill="#2dd4bf">
+      <g opacity="0"><rect x="430" y="30" width="2" height="8"/><rect x="427" y="33" width="8" height="2"/><animate attributeName="opacity" values="0;1;0" dur="1.6s" repeatCount="indefinite"/></g>
+      <g opacity="0" fill="#a78bfa"><rect x="200" y="40" width="2" height="8"/><rect x="197" y="43" width="8" height="2"/><animate attributeName="opacity" values="0;1;0" dur="2.2s" begin="-.8s" repeatCount="indefinite"/></g>
+    </g>
+  </g>
+</svg>

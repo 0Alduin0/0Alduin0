@@ -2,9 +2,15 @@
 
 Bu depo `0Alduin0/0Alduin0` GitHub profil README’sidir.
 
-## Otomatik güncelleme
+## README görselleri
 
-`.github/workflows/update-profile.yml` aşağıdaki işlemleri yapar:
+- `assets/animated-banner.svg` ve `assets/title-*.svg` elle yazılmış, animasyonlu SVG'lerdir; derleme adımı yoktur.
+- Katkı yılanı `.github/workflows/snake.yml` ile her gün 00:00'da (Europe/Istanbul), `main`'e her push'ta ve elle tetiklendiğinde üretilir. Çıktılar `gh-pages` dalına yazılır; README bu daldaki `github-snake.svg` / `github-snake-dark.svg` dosyalarını kullanır.
+- İlk kurulumda **Actions → Katkı yılanını oluştur → Run workflow** ile bir kez elle çalıştırın; `gh-pages` dalı oluşana kadar yılan görseli kırık görünür.
+
+## Otomatik güncelleme (eski kapak)
+
+`.github/workflows/update-profile.yml` aşağıdaki işlemleri yapar (bu kapak artık README'de kullanılmıyor):
 
 1. Unity temalı `assets/hero.gif` kapağını yeniden üretir.
 2. Betikleri ve üretilen görselleri doğrular.
