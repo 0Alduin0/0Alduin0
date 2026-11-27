@@ -25,48 +25,6 @@ class Enes:
 
 Balıkesir Üniversitesi Bilgisayar Mühendisliği 4. sınıf öğrencisiyim. Python ve FastAPI ile backend servisleri, otomasyon ve veri toplama sistemleri; React ile web arayüzleri; Unity ve C# ile 2D/3D oyunlar geliştiriyorum. Gerçek zamanlı iletişim, yapay zekâ servis entegrasyonları ve serverless otomasyonlar üzerinde çalışıyorum. Temiz kod, sürdürülebilir mimari ve gerçek problemlere uygulanabilir çözümler önceliğim.
 
-<p align="center"><img src="./assets/title-projects.svg" width="100%" alt="Öne Çıkan Projeler" /></p>
-
-### 🛰️ Can Bağı — Afet Haberleşme Sistemi
-
-> 🏆 **EBST Hackathon 2026 Birincisi** — 17 takım arasında 1.
-
-Deprem anında GSM ve internet çöktüğünde ESP32 mesh ağı üzerinden SOS ve koordinasyon sağlayan sistemin backend'ini yazdım.
-
-- FastAPI + SQLite ile REST API, WebSocket ile anlık veri iletimi
-- Groq AI (Llama 3.3) ile aciliyet skorlaması, Haversine ile gönüllü eşleştirme
-- JWT ile 3 katmanlı rol sistemi, pyserial ile ESP32 seri köprüsü
-
-`FastAPI` `SQLite` `WebSocket` `JWT` `Groq AI` `ESP32` `React` `Flutter`
-
-### 💎 [Crystal Clutch — Mobil Match-3 Oyunu](https://github.com/0Alduin0/crystal-clutch)
-
-100 level, özel kristaller ve kombolar, 4 engel türü, power-up marketi ve ejderhanın 7 aşamada büyüdüğü 3D yuva sahnesi içeren eksiksiz bir mobil oyun. Tasarım, kod ve levellerin tamamı bana ait.
-
-- **Level Lab:** Oyun kurallarının Unity'siz bir kopyasını ve insan gibi oynayan 3 beceri seviyeli bir bot yazdım. Çok çekirdekli Monte Carlo simülasyonuyla 100 levelin hiçbirini elle yerleştirmeden hedef zorluk eğrisine oturttum (ortalama sapma +0,2 puan).
-- Kontrollü şans ayarıyla rastgele oynayan botun kazanma oranını %68–100'den %9–40'a indirdim.
-- Nesne havuzlama, IL2CPP ve artımlı GC ile 60 FPS hedefli mobil optimizasyon; çevrimdışıyken de bozulmayan Unity Gaming Services skor tablosu.
-
-`Unity 6` `URP` `C#` `DOTween` `Monte Carlo` `Android` · [**APK indir**](https://github.com/0Alduin0/crystal-clutch/releases/latest)
-
-### 🔔 [Donanım Arşivi — Fırsat Takipçisi](https://github.com/0Alduin0/donanim-arsiv)
-
-Donanimarsivi.com Sıcak Fırsatlar bölümünü izleyen ve takip edilen donanımlarda indirim olduğunda WhatsApp bildirimi gönderen serverless bot. GitHub Actions ile her 10 dakikada çalışan, sıfır maliyetli bir pipeline.
-
-`Python` `BeautifulSoup` `GitHub Actions` `CallMeBot API`
-
-### 🕹️ [Oynanabilir Portfolyo](https://enesyurekli.vercel.app)
-
-Projelerin çekirdek mekaniklerini (match-3 kuralları, verlet fizikli birleştirme, mesh ağ) kütüphane kullanmadan, HTML Canvas ile tarayıcıda oynanabilen demolara dönüştürdüm.
-
-`JavaScript` `HTML Canvas` `Vercel`
-
-### 🍉 [Fruit Merge — 2D Fizik Tabanlı Puzzle](https://github.com/0Alduin0/FruitMerge-Game)
-
-Aynı iki meyvenin çarpışınca bir üst meyveye dönüştüğü birleştirme oyunu. Rigidbody2D ve CircleCollider2D ile birleşme mekaniği, C# ile skor ve tehlike çizgisine dayalı oyun sonu sistemi.
-
-`Unity` `C#` `2D Physics` `Mobile UI`
-
 <p align="center"><img src="./assets/title-tech.svg" width="100%" alt="Teknolojiler" /></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=python,fastapi,sqlite,cs,unity,js,react,vite,tailwind,html,githubactions,git,github,vscode,visualstudio,idea,postman&perline=9" alt="Teknolojiler" /></p>
